@@ -1,2 +1,0 @@
-Exercise images come from the free-exercise-db project (github.com/yuhonas/free-exercise-db), released under the Unlicense (public domain).
-Images are the closest available match to each exercise (for example, the pec dec uses the machine butterfly image and unilateral variants use the standard version).
